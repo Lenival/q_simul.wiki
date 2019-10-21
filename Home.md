@@ -5,6 +5,10 @@ Appendix A Linear Algebra for Quantum Computation
 
 https://cds.cern.ch/record/1522001/files/978-1-4614-6336-8_BookBackMatter.pdf
 
+Quantum Walks and Search Algorithms
+
+https://it.dru.ac.th/o-bookcs/pdfs/14.pdf
+
 Hilbert spaces
 
 https://www.quantiki.org/wiki/hilbert-spaces
