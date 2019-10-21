@@ -1,0 +1,22 @@
+Welcome to the q_simul wiki!
+
+
+Appendix A Linear Algebra for Quantum Computation
+
+https://cds.cern.ch/record/1522001/files/978-1-4614-6336-8_BookBackMatter.pdf
+
+Hilbert spaces
+
+https://www.quantiki.org/wiki/hilbert-spaces
+
+Lecture 2: Quantum Algorithms
+
+https://people.eecs.berkeley.edu/~vazirani/s09quantum/notes/lecture2.pdf
+
+Quantum computing - the next challenge in circuit and system design
+
+https://ieeexplore.ieee.org/document/7870244
+
+Cryo-CMOS Circuits and Systems for Quantum Computing Applications
+
+https://ieeexplore.ieee.org/document/8036394
