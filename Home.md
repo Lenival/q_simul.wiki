@@ -1,5 +1,8 @@
 Welcome to the q_simul wiki!
 
+A Course in Quantum Computing - Michael Loceff Foothill College
+
+https://www.fgamedia.org/faculty/loceff/cs_courses/cs_83a/Intro_to_QC_Vol_1_Loceff.pdf
 
 Appendix A Linear Algebra for Quantum Computation
 
