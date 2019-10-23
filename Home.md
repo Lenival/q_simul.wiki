@@ -1,5 +1,9 @@
 Welcome to the q_simul wiki!
 
+Introduction to Coding Quantum Algorithms: A Tutorial Series Using Qiskit
+
+https://arxiv.org/pdf/1903.04359.pdf
+
 A Course in Quantum Computing - Michael Loceff Foothill College
 
 https://www.fgamedia.org/faculty/loceff/cs_courses/cs_83a/Intro_to_QC_Vol_1_Loceff.pdf
